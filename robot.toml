@@ -1,1 +1,6 @@
 output-dir = "results"
+
+[tool.robotcode.robot]
+args = [
+    "-v", "images_dir:results"
+]
